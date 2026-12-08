@@ -1,0 +1,9 @@
+night_owl|night_owl|pass123|NINJA
+user_7731|user_7731|pass123|DETECTIVE
+detective_01|detective_01|pass123|DETECTIVE
+user_4402|user_4402|pass123|GHOST
+casper_x|casper_x|pass123|GHOST
+bolt_bot|bolt_bot|pass123|ROBOT
+user_9001|user_9001|pass123|ROBOT
+luna_92|luna_92|pass123|GHOST
+shadow_fox|shadow_fox|pass123|NINJA

@@ -1,0 +1,7 @@
+detective_01|night_owl|2
+detective_01|casper_x|6
+detective_01|bolt_bot|8
+detective_01|luna_92|12
+detective_01|shadow_fox|5
+bolt_bot|detective_01|8
+luna_92|detective_01|12

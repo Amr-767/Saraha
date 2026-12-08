@@ -1,0 +1,12 @@
+user_7731|detective_01|2026-12-08 21:10|-1|I think you should tell them how you really feel.
+user_7731|detective_01|2026-12-08 22:05|2|You are braver than you think.
+detective_01|shadow_fox|2026-12-06 21:00|-1|No problem, you'd do the same for me.
+detective_01|user_9001|2026-12-07 19:15|-1|Whoever you are, thank you for the kind words.
+detective_01|bolt_bot|2026-12-08 21:45|-1|Debug your sleep schedule, friend.
+detective_01|luna_92|2026-12-08 23:45|-1|Haha, you're too kind! See you Monday.
+user_4402|detective_01|2026-12-07 18:05|-1|Your playlist taste is suspiciously good.
+casper_x|detective_01|2026-12-08 09:15|0|You make hard days feel lighter.
+bolt_bot|detective_01|2026-12-08 16:30|1|Your last presentation was genuinely brilliant.
+luna_92|detective_01|2026-12-06 14:20|-1|Coffee on me next week?
+luna_92|detective_01|2026-12-08 23:40|-1|You always make the whole office laugh. Never change!
+shadow_fox|detective_01|2026-12-07 20:40|-1|Thanks for covering my shift, I owe you one.
